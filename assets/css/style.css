@@ -1185,3 +1185,154 @@ button, input, textarea { font: inherit; color: inherit; }
   .track__right { grid-column: 2; flex-wrap: wrap; gap: 0.45rem 0.75rem; margin-top: -0.3rem; }
   .badge { white-space: normal; }
 }
+
+/* ---------- 35. Research & Heritage ---------- */
+.tibetan {
+  font-family: 'Noto Serif Tibetan', 'Kailasa', 'Monlam Tibetan', 'Microsoft Himalaya', 'Jomolhari', serif;
+  font-weight: 400;
+}
+.hanzi {
+  font-family: 'Noto Serif SC', 'Songti SC', 'SimSun', 'PingFang SC', serif;
+}
+.research-lead {
+  font-size: clamp(1.05rem, 1.45vw, 1.3rem);
+  line-height: 1.7; color: var(--text-dim); max-width: 68ch;
+}
+
+/* Catalogue ledger */
+.ledger {
+  border-top: 1px solid var(--hairline);
+  margin-top: clamp(2rem, 4vw, 3rem);
+}
+.ledger__row {
+  display: grid;
+  grid-template-columns: minmax(0, 1.4fr) minmax(0, 1fr) minmax(0, 1.3fr) auto;
+  align-items: center;
+  gap: 0.5rem 1.2rem;
+  padding: 0.95rem 0.25rem;
+  border-bottom: 1px solid var(--hairline);
+  transition: background 0.35s var(--ease), padding-inline 0.35s var(--ease);
+}
+.ledger__row:hover { background: rgba(201,162,39,0.05); padding-inline: 0.75rem; }
+.ledger__tib { font-size: 1.12rem; color: var(--gold-lite); line-height: 1.5; }
+.ledger__cn { font-size: 0.95rem; color: var(--text); }
+.ledger__en { font-size: 0.82rem; color: var(--text-mute); letter-spacing: 0.02em; }
+.ledger__count {
+  font-family: var(--font-display); font-size: 1.5rem; font-weight: 400;
+  color: var(--gold-lite); font-variant-numeric: tabular-nums; text-align: right;
+  min-width: 3.2ch;
+}
+.ledger__row--total {
+  border-bottom: 0; border-top: 1px solid rgba(201,162,39,0.45);
+  margin-top: 0.4rem; padding-top: 1.15rem;
+}
+.ledger__row--total .ledger__cn,
+.ledger__row--total .ledger__tib { color: var(--gold-lite); }
+.ledger__row--total .ledger__count { font-size: 2rem; }
+@media (max-width: 680px) {
+  .ledger__row { grid-template-columns: minmax(0, 1fr) auto; gap: 0.15rem 1rem; }
+  .ledger__tib { grid-column: 1; grid-row: 1; }
+  .ledger__count { grid-column: 2; grid-row: 1 / span 2; align-self: center; }
+  .ledger__cn { grid-column: 1; grid-row: 2; }
+  .ledger__en { grid-column: 1 / -1; grid-row: 3; font-size: 0.76rem; }
+}
+
+/* Five-family cards */
+.family {
+  position: relative; overflow: hidden;
+  border: 1px solid var(--hairline); border-radius: 6px;
+  background: linear-gradient(165deg, rgba(255,255,255,0.045), rgba(255,255,255,0.012));
+  padding: clamp(1.5rem, 2.6vw, 2.3rem);
+  transition: border-color 0.55s var(--ease), transform 0.55s var(--ease);
+}
+.family:hover { border-color: rgba(201,162,39,0.42); transform: translateY(-4px); }
+.family__glyph {
+  position: absolute; top: 0.35rem; right: 1rem;
+  font-size: clamp(3.5rem, 6vw, 5.5rem); line-height: 1;
+  color: rgba(201,162,39,0.10); pointer-events: none; user-select: none;
+}
+.family__name { display: flex; align-items: baseline; gap: 0.6rem; flex-wrap: wrap; }
+.family__tib { font-size: 1.6rem; color: var(--gold-lite); }
+.family__rom { font-family: var(--font-display); font-size: 1.65rem; font-weight: 400; color: var(--text); }
+.family__cn { font-size: 0.8rem; letter-spacing: 0.14em; color: var(--text-mute); }
+.family__role {
+  display: inline-block; margin-top: 0.85rem;
+  font-size: 0.6rem; letter-spacing: 0.22em; text-transform: uppercase;
+  color: var(--saffron);
+}
+.family__text { font-size: 0.92rem; color: var(--text-dim); line-height: 1.68; margin-top: 0.85rem; }
+.family__subs { margin-top: 1rem; padding-top: 0.9rem; border-top: 1px solid var(--hairline); font-size: 0.78rem; color: var(--text-mute); line-height: 1.6; }
+.families { display: grid; gap: clamp(0.8rem, 1.5vw, 1.15rem); grid-template-columns: 1fr; margin-top: clamp(2rem, 4vw, 3rem); }
+@media (min-width: 720px) { .families { grid-template-columns: repeat(2, 1fr); } }
+@media (min-width: 1080px) { .families { grid-template-columns: repeat(3, 1fr); } }
+
+/* 17-stage narrative arc */
+.arc {
+  display: flex; flex-wrap: wrap; gap: 0.5rem;
+  counter-reset: arc; margin-top: clamp(1.8rem, 3.5vw, 2.6rem);
+  list-style: none; padding: 0;
+}
+.arc__item {
+  counter-increment: arc;
+  display: inline-flex; align-items: baseline; gap: 0.45rem;
+  padding: 0.48rem 0.85rem;
+  border: 1px solid var(--hairline); border-radius: 999px;
+  background: rgba(255,255,255,0.025);
+  font-size: 0.82rem; color: var(--text-dim);
+}
+.arc__item::before {
+  content: counter(arc, decimal-leading-zero);
+  font-family: var(--font-display); font-size: 0.78rem; color: var(--gold);
+  font-variant-numeric: tabular-nums;
+}
+
+/* Source document cards */
+.docs { display: grid; gap: 1rem; grid-template-columns: 1fr; margin-top: clamp(2rem, 4vw, 3rem); }
+@media (min-width: 760px) { .docs { grid-template-columns: repeat(3, 1fr); } }
+.doc {
+  display: flex; flex-direction: column; gap: 0.65rem;
+  border: 1px solid var(--hairline); border-radius: 6px;
+  padding: clamp(1.4rem, 2.2vw, 2rem);
+  background: linear-gradient(165deg, rgba(255,255,255,0.04), rgba(255,255,255,0.01));
+  text-decoration: none; color: inherit;
+  transition: border-color 0.45s var(--ease), transform 0.45s var(--ease);
+}
+.doc:hover { border-color: rgba(201,162,39,0.5); transform: translateY(-4px); }
+.doc__tag {
+  font-size: 0.6rem; letter-spacing: 0.22em; text-transform: uppercase;
+  color: var(--gold);
+}
+.doc__title { font-family: var(--font-display); font-size: 1.35rem; font-weight: 400; line-height: 1.2; }
+.doc__orig { font-size: 0.8rem; color: var(--text-mute); line-height: 1.55; }
+.doc__desc { font-size: 0.86rem; color: var(--text-dim); line-height: 1.65; margin-top: auto; }
+.doc__foot {
+  display: flex; align-items: center; justify-content: space-between; gap: 0.5rem;
+  padding-top: 0.9rem; margin-top: 0.35rem;
+  border-top: 1px solid var(--hairline);
+  font-size: 0.72rem; letter-spacing: 0.14em; text-transform: uppercase; color: var(--gold-lite);
+}
+.doc__arrow { transition: transform 0.45s var(--ease); }
+.doc:hover .doc__arrow { transform: translateX(5px); }
+
+/* Comparative study callout grid */
+.compare { display: grid; gap: 0; border-top: 1px solid var(--hairline); margin-top: clamp(2rem, 4vw, 3rem); }
+.compare__row {
+  display: grid; gap: 0.6rem 1.5rem;
+  grid-template-columns: 1fr;
+  padding: 1.35rem 0; border-bottom: 1px solid var(--hairline);
+}
+@media (min-width: 780px) { .compare__row { grid-template-columns: 14rem minmax(0, 1fr); } }
+.compare__key { font-family: var(--font-display); font-size: 1.2rem; color: var(--gold-lite); }
+.compare__val { font-size: 0.92rem; color: var(--text-dim); line-height: 1.7; }
+.compare__val strong { color: var(--text); font-weight: 500; }
+
+/* Inline Tibetan motif band */
+.motif {
+  display: flex; align-items: center; justify-content: center; gap: clamp(1rem, 3vw, 2.5rem);
+  flex-wrap: wrap; padding-block: clamp(1.5rem, 3vw, 2.4rem);
+  border-block: 1px solid var(--hairline);
+  color: var(--gold-lite); opacity: 0.72;
+  font-size: clamp(1.4rem, 3vw, 2.2rem);
+}
+.motif span { white-space: nowrap; }
+.motif i { width: 5px; height: 5px; border-radius: 50%; background: var(--gold); display: inline-block; }
