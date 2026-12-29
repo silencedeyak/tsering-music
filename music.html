@@ -2,29 +2,117 @@
 <html lang="en">
 <head>
 <script>document.documentElement.classList.add("js");</script>
-
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Music — Discography &amp; Works | Tsering Music</title>
 <meta name="description" content="Discography of Tsering Dondrup: orchestral and theatrical works, vocal compositions, electronic pieces and documentary scores spanning five decades.">
 <meta name="theme-color" content="#06060a">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400&family=Inter:wght@200;300;400;500&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="assets/css/style.css">
+<meta name="color-scheme" content="dark">
+<link rel="canonical" href="https://tseringmusic.eu/music">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Tsering Music">
+<meta property="og:locale" content="en_US">
+<meta property="og:url" content="https://tseringmusic.eu/music">
+<meta property="og:title" content="Music &amp; Discography — Tsering Dondrup | Tsering Music">
+<meta property="og:description" content="Discography of Tsering Dondrup: orchestral and theatrical works, vocal compositions, electronic pieces and documentary scores spanning five decades.">
+<meta property="og:image" content="https://tseringmusic.eu/assets/img/dance-drama.webp">
+<meta property="og:image:alt" content="Tsering Dondrup — Tibetan composer">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Music &amp; Discography — Tsering Dondrup | Tsering Music">
+<meta name="twitter:description" content="Discography of Tsering Dondrup: orchestral and theatrical works, vocal compositions, electronic pieces and documentary scores spanning five decades.">
+<meta name="twitter:image" content="https://tseringmusic.eu/assets/img/dance-drama.webp">
+<link rel="preload" href="assets/fonts/cormorant-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="assets/css/fonts.css?v=20261229a">
+<link rel="stylesheet" href="assets/css/style.css?v=20261229a">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://tseringmusic.eu/#website",
+      "url": "https://tseringmusic.eu/",
+      "name": "Tsering Music",
+      "inLanguage": "en",
+      "publisher": {
+        "@id": "https://tseringmusic.eu/#person"
+      }
+    },
+    {
+      "@type": "Person",
+      "@id": "https://tseringmusic.eu/#person",
+      "name": "Tsering Dondrup",
+      "alternateName": [
+        "才让当周",
+        "ཚེ་རིང་"
+      ],
+      "jobTitle": [
+        "Composer",
+        "Musicologist",
+        "Tibetan Music Researcher"
+      ],
+      "description": "Tibetan composer, musicologist and cultural ambassador with five decades of pioneering Tibetan musical expression.",
+      "birthPlace": {
+        "@type": "Place",
+        "name": "Labrang, Gannan, Gansu, China"
+      },
+      "worksFor": {
+        "@type": "Organization",
+        "name": "Royal Museum of Musical Instruments",
+        "address": "Belgium"
+      },
+      "knowsAbout": [
+        "Tibetan traditional music",
+        "Orchestral composition",
+        "Electro-acoustic music",
+        "Musicology",
+        "Cultural preservation"
+      ],
+      "url": "https://tseringmusic.eu/"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://tseringmusic.eu/music#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://tseringmusic.eu/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Music",
+          "item": "https://tseringmusic.eu/music"
+        }
+      ]
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://tseringmusic.eu/music#webpage",
+      "url": "https://tseringmusic.eu/music",
+      "name": "Music — Discography &amp; Works | Tsering Music",
+      "isPartOf": {
+        "@id": "https://tseringmusic.eu/#website"
+      },
+      "about": {
+        "@id": "https://tseringmusic.eu/#person"
+      },
+      "breadcrumb": {
+        "@id": "https://tseringmusic.eu/music#breadcrumb"
+      }
+    }
+  ]
+}
+</script>
 </head>
+
 <body>
 
 <a class="skip" href="#main">Skip to main content</a>
-
-<div class="loader">
-  <div class="loader__inner">
-    <div class="loader__mark">Music</div>
-    <div class="loader__rule"></div>
-    <div class="loader__pct">000 — Loading</div>
-  </div>
-</div>
-
 <div class="grain" aria-hidden="true"></div>
 <div class="vignette" aria-hidden="true"></div>
 <div class="progress"><div class="progress__bar"></div></div>
@@ -37,18 +125,18 @@
   <nav class="nav__links" aria-label="Primary">
     <a class="nav__link" href="index.html">Home</a>
     <a class="nav__link" href="biography.html">Biography</a>
-    <a class="nav__link is-active" href="music.html">Music</a>
+    <a class="nav__link is-active" href="music.html" aria-current="page">Music</a>
     <a class="nav__link" href="artistic-vision.html">Artistic Vision</a>
     <a class="nav__link" href="gallery.html">Gallery</a>
     <a class="nav__cta" href="contact.html"><span>Contact</span></a>
   </nav>
-  <button class="burger" aria-label="Open menu" aria-expanded="false"><i></i><i></i><i></i></button>
+  <button class="burger" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="drawer"><i></i><i></i><i></i></button>
 </header>
 
-<div class="drawer" id="drawer">
+<div class="drawer" id="drawer" aria-hidden="true" inert>
   <a href="index.html">Home</a>
   <a href="biography.html">Biography</a>
-  <a href="music.html">Music</a>
+  <a href="music.html" aria-current="page">Music</a>
   <a href="artistic-vision.html">Artistic Vision</a>
   <a href="gallery.html">Gallery</a>
   <a href="contact.html">Contact</a>
@@ -71,7 +159,7 @@
   <div class="wrap">
     <div class="feature" data-reveal>
       <div class="feature__media">
-        <img src="assets/img/dance-drama.jpg" alt="Scene from the dance drama Sai·Dun Yue and Dun Zhu" loading="lazy">
+        <img src="assets/img/dance-drama.webp" alt="Scene from the dance drama Sai·Dun Yue and Dun Zhu" srcset="assets/img/dance-drama-sm.webp 900w, assets/img/dance-drama.webp 1536w" sizes="(max-width: 640px) 92vw, (max-width: 1024px) 48vw, 33vw" decoding="async" loading="lazy" width="1536" height="1024">
         <span class="feature__badge">Featured Work</span>
       </div>
       <div class="feature__body">
@@ -102,6 +190,7 @@
       <button class="filter" data-filter="electronic">Electronic</button>
       <button class="filter" data-filter="screen">Film &amp; TV</button>
     </div>
+    <p class="form__note">Archive recordings available on request — use the play control to jump to enquiries.</p>
 
     <div class="tracks" data-reveal data-delay="160">
       <!-- Orchestral -->
@@ -235,7 +324,7 @@
       <div class="split__aside">
         <p class="eyebrow" data-reveal="fade">Listen Now</p>
         <h2 class="h2" data-reveal data-delay="60" style="max-width:14ch">Explore his music on your favourite platforms</h2>
-        <p class="lead mt-2" data-reveal data-delay="120">From cassette releases across Tibetan-language radio to contemporary streaming — the catalogue continues to travel.</p>
+        <p class="lead mt-2" data-reveal data-delay="120">From cassette releases across Tibetan-language radio to contemporary platforms — the catalogue is being digitised. Streaming links will be published here as they become available; for recordings and licensing enquiries, please get in touch.</p>
         <div class="mt-2" data-reveal data-delay="180" style="display:flex;align-items:center;gap:1rem">
           <span class="eq" data-bars="8" style="height:44px"></span>
           <span style="font-size:0.66rem;letter-spacing:0.28em;text-transform:uppercase;color:var(--text-mute)">Now in rotation</span>
@@ -243,14 +332,14 @@
       </div>
       <div>
         <div class="platforms" data-reveal data-delay="120">
-          <a class="platform" href="contact.html"><span class="platform__ico">🎵</span><span class="platform__name">Spotify</span></a>
-          <a class="platform" href="contact.html"><span class="platform__ico">🍎</span><span class="platform__name">Apple Music</span></a>
-          <a class="platform" href="contact.html"><span class="platform__ico">📺</span><span class="platform__name">YouTube Music</span></a>
-          <a class="platform" href="contact.html"><span class="platform__ico">🎶</span><span class="platform__name">Tidal</span></a>
-          <a class="platform" href="contact.html"><span class="platform__ico">🛒</span><span class="platform__name">Amazon Music</span></a>
-          <a class="platform" href="contact.html"><span class="platform__ico">☁️</span><span class="platform__name">SoundCloud</span></a>
+          <div class="platform"><span class="platform__ico"><span aria-hidden="true">🎵</span></span><span class="platform__name">Spotify</span><span class="platform__status">Coming soon</span></div>
+          <div class="platform"><span class="platform__ico"><span aria-hidden="true">🍎</span></span><span class="platform__name">Apple Music</span><span class="platform__status">Coming soon</span></div>
+          <div class="platform"><span class="platform__ico"><span aria-hidden="true">📺</span></span><span class="platform__name">YouTube Music</span><span class="platform__status">Coming soon</span></div>
+          <div class="platform"><span class="platform__ico"><span aria-hidden="true">🎶</span></span><span class="platform__name">Tidal</span><span class="platform__status">Coming soon</span></div>
+          <div class="platform"><span class="platform__ico"><span aria-hidden="true">🛒</span></span><span class="platform__name">Amazon Music</span><span class="platform__status">Coming soon</span></div>
+          <div class="platform"><span class="platform__ico"><span aria-hidden="true">☁️</span></span><span class="platform__name">SoundCloud</span><span class="platform__status">Coming soon</span></div>
         </div>
-      </div>
+        <div class="mt-2" data-reveal data-delay="180"><a class="tlink" href="contact.html">Request recordings &amp; streaming links <span aria-hidden="true">→</span></a></div></div>
     </div>
   </div>
 </section>
@@ -263,32 +352,32 @@
 
     <div class="pillars mt-3">
       <article class="pillar" data-reveal data-delay="0">
-        <span class="pillar__ico">🏔️</span>
+        <span class="pillar__ico"><span aria-hidden="true">🏔️</span></span>
         <h3 class="pillar__title">Tibetan Plateau Landscapes</h3>
         <p class="pillar__text">The vast, sacred geography of Tibet — from snow-capped peaks to endless grasslands — provides the spatial and emotional foundation for his compositions.</p>
       </article>
       <article class="pillar" data-reveal data-delay="60">
-        <span class="pillar__ico">🙏</span>
+        <span class="pillar__ico"><span aria-hidden="true">🙏</span></span>
         <h3 class="pillar__title">Monastic Chant Traditions</h3>
         <p class="pillar__text">The deep vocal traditions of Tibetan Buddhist monasteries, particularly from Labrang Monastery, inform the harmonic and melodic structures of his work.</p>
       </article>
       <article class="pillar" data-reveal data-delay="120">
-        <span class="pillar__ico">🎶</span>
+        <span class="pillar__ico"><span aria-hidden="true">🎶</span></span>
         <h3 class="pillar__title">Folk Song Heritage</h3>
         <p class="pillar__text">Traditional Tibetan folk songs — work songs, love songs, ceremonial songs — form the melodic DNA running through all of his compositions.</p>
       </article>
       <article class="pillar" data-reveal data-delay="180">
-        <span class="pillar__ico">🎻</span>
+        <span class="pillar__ico"><span aria-hidden="true">🎻</span></span>
         <h3 class="pillar__title">Western Classical Tradition</h3>
         <p class="pillar__text">Training in Western harmony, counterpoint and orchestration allows him to present Tibetan musical ideas with sophisticated structural complexity.</p>
       </article>
       <article class="pillar" data-reveal data-delay="240">
-        <span class="pillar__ico">🎭</span>
+        <span class="pillar__ico"><span aria-hidden="true">🎭</span></span>
         <h3 class="pillar__title">Theatrical Storytelling</h3>
         <p class="pillar__text">Tibetan opera (Lhamo) and Reba performance traditions influence his approach to musical narrative and dramatic pacing.</p>
       </article>
       <article class="pillar" data-reveal data-delay="300">
-        <span class="pillar__ico">💫</span>
+        <span class="pillar__ico"><span aria-hidden="true">💫</span></span>
         <h3 class="pillar__title">Spiritual Philosophy</h3>
         <p class="pillar__text">Buddhist concepts of impermanence, compassion and interconnection shape the emotional and philosophical content of his musical expression.</p>
       </article>
@@ -335,7 +424,7 @@
       </div>
       <div>
         <h4>Explore</h4>
-        <ul>
+        <ul aria-label="Explore">
           <li><a href="index.html">Home</a></li>
           <li><a href="biography.html">Biography</a></li>
           <li><a href="music.html">Music</a></li>
@@ -345,7 +434,7 @@
       </div>
       <div>
         <h4>Connect</h4>
-        <ul>
+        <ul aria-label="Connect">
           <li><a href="contact.html">Contact</a></li>
           <li><a href="music.html#listen">Streaming</a></li>
           <li><a href="music.html#discography">Discography</a></li>
@@ -361,6 +450,8 @@
   </div>
 </footer>
 
-<script src="assets/js/main.js"></script>
+<button class="to-top" type="button" aria-label="Back to top" title="Back to top">↑</button>
+
+<script src="assets/js/main.js?v=20261229a" defer></script>
 </body>
 </html>
