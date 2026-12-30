@@ -26,6 +26,7 @@
 <link rel="preload" href="assets/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="assets/css/fonts.css?v=20261229a">
 <link rel="stylesheet" href="assets/css/style.css?v=20261229a">
+<link rel="stylesheet" href="assets/css/research.css?v=20261230b">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -77,7 +78,7 @@
 </script>
 </head>
 
-<body>
+<body class="page-research">
 
 <a class="skip" href="#main">Skip to main content</a>
 <div class="grain" aria-hidden="true"></div>
@@ -114,15 +115,32 @@
 
 <main id="main">
 
-<!-- ===== HEADER ===== -->
-<section class="section" style="padding-bottom:clamp(2rem,5vw,3.5rem);padding-top:clamp(9rem,18vh,13rem)">
+<!-- ===== HERO ===== -->
+<section class="section research-hero" style="padding-bottom:clamp(2rem,5vw,3.5rem);padding-top:clamp(9rem,18vh,13rem)">
+  <canvas class="research-dust" aria-hidden="true"></canvas>
+  <span class="research-hero__glyph tibetan" aria-hidden="true">གཞས།</span>
   <div class="wrap">
     <p class="eyebrow" data-reveal="fade">Research &amp; Heritage Preservation</p>
     <h1 class="h-display js-split" data-reveal data-delay="60">Preserving the Living Memory of Tibetan Folk Music</h1>
+    <div class="research-hero__rule" aria-hidden="true"></div>
     <p class="lead mt-2" data-reveal data-delay="160">Half a century of fieldwork, classification and digitization — giving the world's first readable, singable edition of Tibet's traditional song-dance heritage.</p>
     <p class="tibetan mt-2" data-reveal data-delay="220" style="font-size:clamp(1.1rem,2vw,1.5rem);color:var(--gold-lite)">བོད་པའི་དམངས་ཁོད་སོལ་རྒྱན་གི་གླུ་གར་རོ་དབྱངས།</p>
   </div>
 </section>
+
+<!-- ===== CHAPTER INDEX ===== -->
+<nav class="chapter-bar" aria-label="Research chapters">
+  <div class="chapter-bar__inner">
+    <a class="chapter-bar__link" href="#fieldwork" data-for="fieldwork"><span class="chapter-bar__num">01</span>Fieldwork</a>
+    <a class="chapter-bar__link" href="#naming" data-for="naming"><span class="chapter-bar__num">02</span>Naming</a>
+    <a class="chapter-bar__link" href="#classification" data-for="classification"><span class="chapter-bar__num">03</span>Five Families</a>
+    <a class="chapter-bar__link" href="#catalogue" data-for="catalogue"><span class="chapter-bar__num">04</span>504 Catalogue</a>
+    <a class="chapter-bar__link" href="#digitization" data-for="digitization"><span class="chapter-bar__num">05</span>Digitization</a>
+    <a class="chapter-bar__link" href="#comparative" data-for="comparative"><span class="chapter-bar__num">06</span>Comparative</a>
+    <a class="chapter-bar__link" href="#sources" data-for="sources"><span class="chapter-bar__num">07</span>Sources</a>
+  </div>
+  <div class="chapter-bar__progress" aria-hidden="true"></div>
+</nav>
 
 <!-- ===== STATS ===== -->
 <section class="section section--tight" style="padding-top:0">
@@ -149,7 +167,7 @@
 </section>
 
 <!-- ===== FIELDWORK ===== -->
-<section class="section" style="padding-top:0">
+<section class="section" id="fieldwork" style="padding-top:0">
   <div class="wrap">
     <div class="feature" data-reveal>
       <div class="feature__media">
@@ -166,10 +184,11 @@
   </div>
 </section>
 
-<!-- ===== MOTIF BAND ===== -->
-<div class="wrap">
-  <div class="motif tibetan" data-reveal="fade" aria-hidden="true">
-    <span>གཞས།</span><i></i><span>གླུ།</span><i></i><span>བྲོ།</span><i></i><span>གར།</span><i></i><span>སྒྲུང་།</span><i></i><span>རྡུང་ལེན།</span>
+<!-- ===== SEAMLESS TIBETAN MOTIF MARQUEE ===== -->
+<div class="motif-marquee" aria-hidden="true">
+  <div class="motif-marquee__track">
+    <div class="motif-marquee__group tibetan"><span>གཞས།</span><i></i><span>གླུ།</span><i></i><span>བྲོ།</span><i></i><span>གར།</span><i></i><span>སྒྲུང་།</span><i></i><span>རྡུང་ལེན།</span><i></i></div>
+    <div class="motif-marquee__group tibetan"><span>གཞས།</span><i></i><span>གླུ།</span><i></i><span>བྲོ།</span><i></i><span>གར།</span><i></i><span>སྒྲུང་།</span><i></i><span>རྡུང་ལེན།</span><i></i></div>
   </div>
 </div>
 
@@ -210,6 +229,7 @@
         <cite>— From the preface to <em>Tibetan Traditional Folk Song-Dance</em></cite>
       </blockquote>
     </div>
+    <div class="section-rule" aria-hidden="true"></div>
   </div>
 </section>
 
@@ -227,6 +247,7 @@
         <span class="family__role">Song-dance · the popular voice</span>
         <p class="family__text">Neither purely song nor purely dance — the form is called simply <em>She</em>. Its lyrics are free and everyday: love, blessing, work, nature, wit, even gentle satire of the powerful. Its six-syllable, three-cadence verse appears in Dunhuang Old Tibetan poetry of the 9th century and was used by the 6th Dalai Lama Tsangyang Gyatso for some seventy love poems.</p>
         <p class="family__subs"><strong>Includes:</strong> Ba She · Tod She · Tod-pa'i She · Reba She · Kor She · La She (Amdo: 拉伊). <strong>Performance etiquette:</strong> La She is sung between young people at seasonal gatherings, with strict avoidance between elders and juniors and between siblings-in-law.</p>
+        <button class="family__jump" type="button" data-cat="she">View in the 504 catalogue <span aria-hidden="true">→</span></button>
       </article>
 
       <article class="family" data-reveal data-delay="60">
@@ -235,6 +256,7 @@
         <span class="family__role">Pure song · the sacred and festive voice</span>
         <p class="family__text">The only one of the five families that is song alone, without dance. Typically structured in three parallel stanzas of seven or eight syllables, building through comparisons before stating its true meaning. Lu carries Buddhist teaching, reverence for parents and the natural world — and supplies many of the lyrics of the <em>King Gesar</em> epic.</p>
         <p class="family__subs"><strong>Includes:</strong> Lu, Gur Lu (Amdo: Gur Le), Tod Lu, Kham Lu, Dru Lu (pastoral Lu). <strong>New Year sequence:</strong> Praise → Wine song → Wit → Call-and-response → Thanks → Closing blessing.</p>
+        <button class="family__jump" type="button" data-cat="lu">View in the 504 catalogue <span aria-hidden="true">→</span></button>
       </article>
 
       <article class="family" data-reveal data-delay="120">
@@ -243,14 +265,16 @@
         <span class="family__role">Dance · the ceremonial and communal voice</span>
         <p class="family__text">Trok may be performed at any occasion — festivals, religious ceremonies or village celebrations. Because Tibetan traditional dances are overwhelmingly circle dances, the form is also called <em>Kor Trok</em> (“circle dance”). Its literature and music have long been undervalued by categorizing it merely as “dance”.</p>
         <p class="family__subs"><strong>Includes:</strong> Trok, Kor Trok, Zhab Trok, She-chen. <strong>Note:</strong> Both “卓舞” and “锅庄” are rejected as hybrid or mis-transcribed names for this family.</p>
+        <button class="family__jump" type="button" data-cat="trok">View in the 504 catalogue <span aria-hidden="true">→</span></button>
       </article>
 
       <article class="family" data-reveal data-delay="180">
         <span class="family__glyph tibetan" aria-hidden="true">གར།</span>
         <div class="family__name"><span class="family__tib tibetan">གར།</span><span class="family__rom">Gar</span><span class="family__cn hanzi">格尔 · 再柔</span></div>
         <span class="family__role">Humorous festive song-dance</span>
-        <p class="family__text">A witty, humorous folk art of village festivals, concentrated in Huangnan and Gannan Tibetan Autonomous Prefectures, known locally as <em>Tse-rik</em> (“re-柔”). Its lyrics are playful and its steps simple and joyful, beloved precisely because they invite everyone to join. A distinct <em>Gar</em> also exists at the Potala Palace — different in pronunciation, repertoire and form, yet sharing the root meaning of “dance”.</p>
+        <p class="family__text">A witty, humorous folk art of village festivals, concentrated in Huangnan and Gannan Tibetan Autonomous Prefectures, known locally as <em>Tse-rik</em> (“再柔”). Its lyrics are playful and its steps simple and joyful, beloved precisely because they invite everyone to join. A distinct <em>Gar</em> also exists at the Potala Palace — different in pronunciation, repertoire and form, yet sharing the root meaning of “dance”.</p>
         <p class="family__subs"><strong>Character:</strong> Humour, social satire, communal celebration. <strong>Openers:</strong> “A-she”, “A-tse”.</p>
+        <button class="family__jump" type="button" data-cat="gar">View in the 504 catalogue <span aria-hidden="true">→</span></button>
       </article>
 
       <article class="family" data-reveal data-delay="240">
@@ -259,6 +283,7 @@
         <span class="family__role">Epic chant · the narrative voice</span>
         <p class="family__text">The chanting of the <em>Ling Gesar Epic</em> — an encyclopedia of Tibetan literature, poetic metre and storytelling in which every verse can be sung in the <em>Lu</em> style. For Tsering, Zhong is not merely performance but a living vessel of Tibetan cultural memory.</p>
         <p class="family__subs"><strong>Principal repertoire:</strong> <em>Ling Gesar</em> epic songs (格萨尔仲, 13 catalogued pieces).</p>
+        <button class="family__jump" type="button" data-cat="zhong">View in the 504 catalogue <span aria-hidden="true">→</span></button>
       </article>
 
       <article class="family" data-reveal data-delay="300">
@@ -267,8 +292,10 @@
         <span class="family__role">Plucked-string song · the newer member</span>
         <p class="family__text">A more recent addition to the family tree: sung accompanied by the <em>dranyen</em> (<span class="tibetan">རྒྱང་ཐང་</span>) lute. Tsering includes it alongside the five classical families in the catalogue, acknowledging living practice while keeping the older taxonomy intact.</p>
         <p class="family__subs"><strong>Instrument:</strong> Dranyen (six strings in three courses, traditionally tuned to Yu – Shang – Zhi, with Shang as the tonal axis).</p>
+        <button class="family__jump" type="button" data-cat="dunglen">View in the 504 catalogue <span aria-hidden="true">→</span></button>
       </article>
     </div>
+    <div class="section-rule" aria-hidden="true"></div>
   </div>
 </section>
 
@@ -276,56 +303,76 @@
 <section class="section" id="catalogue" style="padding-top:0">
   <div class="wrap">
     <p class="eyebrow" data-reveal="fade">The 504-Work Catalogue</p>
-    <h2 class="h2" data-reveal data-delay="60" style="max-width:22ch">A complete inventory in Tibetan and staff notation</h2>
-    <p class="research-lead mt-2" data-reveal data-delay="120">Every piece in the catalogue is documented in Tibetan script together with universally readable five-line staff notation, accompanied by digitized scores, audio, video and editable MIDI files. The counts below follow the original catalogue exactly.</p>
+    <h2 class="h2" data-reveal data-delay="60" style="max-width:24ch">A complete inventory in Tibetan and staff notation</h2>
+    <p class="research-lead mt-2" data-reveal data-delay="120">Every piece in the catalogue is documented in Tibetan script together with universally readable five-line staff notation, accompanied by digitized scores, audio, video and editable MIDI files. Explore the distribution below, or filter by family.</p>
+
+    <!-- Interactive distribution chart -->
+    <div class="cat-chart" data-reveal="fade">
+      <div class="cat-chart__bars" role="group" aria-label="Distribution of works across fourteen categories"></div>
+      <div class="cat-chart__cap"><span>Each bar = one traditional category · hover to reveal, click to locate</span><span>Peak: 热巴谐 Reba She · 147</span></div>
+    </div>
+
+    <!-- Family filters -->
+    <div class="cat-filters" role="group" aria-label="Filter catalogue by family">
+      <button class="cat-filters__btn is-active" type="button" data-cat="all" aria-pressed="true">All · 504</button>
+      <button class="cat-filters__btn" type="button" data-cat="she" aria-pressed="false">She 谐</button>
+      <button class="cat-filters__btn" type="button" data-cat="lu" aria-pressed="false">Lu 鲁</button>
+      <button class="cat-filters__btn" type="button" data-cat="trok" aria-pressed="false">Trok 卓</button>
+      <button class="cat-filters__btn" type="button" data-cat="gar" aria-pressed="false">Gar 格尔</button>
+      <button class="cat-filters__btn" type="button" data-cat="zhong" aria-pressed="false">Zhong 仲</button>
+      <button class="cat-filters__btn" type="button" data-cat="dunglen" aria-pressed="false">Dunglen 弹唱</button>
+      <button class="cat-filters__btn" type="button" data-cat="other" aria-pressed="false">Other</button>
+    </div>
 
     <div class="ledger" role="table" aria-label="Tibetan folk song-dance catalogue by category">
-      <div class="ledger__row" role="row" data-reveal>
+      <div class="ledger__row" role="row" data-cat="she" data-reveal>
         <span class="ledger__tib tibetan" role="cell">ཁམས་གཞས།</span><span class="ledger__cn hanzi" role="cell">康谐</span><span class="ledger__en" role="cell">Kham She</span><span class="ledger__count" role="cell">15</span>
       </div>
-      <div class="ledger__row" role="row" data-reveal>
+      <div class="ledger__row" role="row" data-cat="gar" data-reveal>
         <span class="ledger__tib tibetan" role="cell">གར།</span><span class="ledger__cn hanzi" role="cell">格尔</span><span class="ledger__en" role="cell">Gar</span><span class="ledger__count" role="cell">35</span>
       </div>
-      <div class="ledger__row" role="row" data-reveal>
+      <div class="ledger__row" role="row" data-cat="lu" data-reveal>
         <span class="ledger__tib tibetan" role="cell">གླུ།</span><span class="ledger__cn hanzi" role="cell">鲁</span><span class="ledger__en" role="cell">Lu</span><span class="ledger__count" role="cell">78</span>
       </div>
-      <div class="ledger__row" role="row" data-reveal>
+      <div class="ledger__row" role="row" data-cat="other" data-reveal>
         <span class="ledger__tib tibetan" role="cell">དམངས་གཞས།</span><span class="ledger__cn hanzi" role="cell">民歌</span><span class="ledger__en" role="cell">Folk songs</span><span class="ledger__count" role="cell">5</span>
       </div>
-      <div class="ledger__row" role="row" data-reveal>
+      <div class="ledger__row" role="row" data-cat="other" data-reveal>
         <span class="ledger__tib tibetan" role="cell">ནང་མ།</span><span class="ledger__cn hanzi" role="cell">囊玛</span><span class="ledger__en" role="cell">Nangma</span><span class="ledger__count" role="cell">11</span>
       </div>
-      <div class="ledger__row" role="row" data-reveal>
+      <div class="ledger__row" role="row" data-cat="trok" data-reveal>
         <span class="ledger__tib tibetan" role="cell">བྲོ།</span><span class="ledger__cn hanzi" role="cell">卓</span><span class="ledger__en" role="cell">Trok</span><span class="ledger__count" role="cell">67</span>
       </div>
-      <div class="ledger__row" role="row" data-reveal>
+      <div class="ledger__row" role="row" data-cat="zhong" data-reveal>
         <span class="ledger__tib tibetan" role="cell">གེ་སར་སྒྲུང་གླུ།</span><span class="ledger__cn hanzi" role="cell">格萨尔仲</span><span class="ledger__en" role="cell">Gesar epic songs</span><span class="ledger__count" role="cell">13</span>
       </div>
-      <div class="ledger__row" role="row" data-reveal>
+      <div class="ledger__row" role="row" data-cat="she" data-reveal>
         <span class="ledger__tib tibetan" role="cell">རས་པའི་གཞས།</span><span class="ledger__cn hanzi" role="cell">热巴谐</span><span class="ledger__en" role="cell">Reba She</span><span class="ledger__count" role="cell">147</span>
       </div>
-      <div class="ledger__row" role="row" data-reveal>
+      <div class="ledger__row" role="row" data-cat="dunglen" data-reveal>
         <span class="ledger__tib tibetan" role="cell">རྡུང་ལེན།</span><span class="ledger__cn hanzi" role="cell">弹唱</span><span class="ledger__en" role="cell">Dunglen (plucked-song)</span><span class="ledger__count" role="cell">15</span>
       </div>
-      <div class="ledger__row" role="row" data-reveal>
+      <div class="ledger__row" role="row" data-cat="she" data-reveal>
         <span class="ledger__tib tibetan" role="cell">ལ་གཞས།</span><span class="ledger__cn hanzi" role="cell">拉伊</span><span class="ledger__en" role="cell">La She (Amdo)</span><span class="ledger__count" role="cell">23</span>
       </div>
-      <div class="ledger__row" role="row" data-reveal>
+      <div class="ledger__row" role="row" data-cat="she" data-reveal>
         <span class="ledger__tib tibetan" role="cell">སྐོར་གཞས།</span><span class="ledger__cn hanzi" role="cell">果谐</span><span class="ledger__en" role="cell">Kor She</span><span class="ledger__count" role="cell">7</span>
       </div>
-      <div class="ledger__row" role="row" data-reveal>
+      <div class="ledger__row" role="row" data-cat="trok" data-reveal>
         <span class="ledger__tib tibetan" role="cell">སྐོར་བྲོ།</span><span class="ledger__cn hanzi" role="cell">果卓</span><span class="ledger__en" role="cell">Kor Tro</span><span class="ledger__count" role="cell">54</span>
       </div>
-      <div class="ledger__row" role="row" data-reveal>
+      <div class="ledger__row" role="row" data-cat="she" data-reveal>
         <span class="ledger__tib tibetan" role="cell">སྟོད་གཞས།</span><span class="ledger__cn hanzi" role="cell">堆谐</span><span class="ledger__en" role="cell">Tod She</span><span class="ledger__count" role="cell">24</span>
       </div>
-      <div class="ledger__row" role="row" data-reveal>
+      <div class="ledger__row" role="row" data-cat="she" data-reveal>
         <span class="ledger__tib tibetan" role="cell">སྟོད་པའི་གཞས།</span><span class="ledger__cn hanzi" role="cell">堆巴谐</span><span class="ledger__en" role="cell">Tod-pa'i She</span><span class="ledger__count" role="cell">10</span>
       </div>
       <div class="ledger__row ledger__row--total" role="row" data-reveal>
         <span class="ledger__tib tibetan" role="cell">བསོམས་གྲངས།</span><span class="ledger__cn hanzi" role="cell">合计</span><span class="ledger__en" role="cell">Total documented works</span><span class="ledger__count" role="cell">504</span>
       </div>
     </div>
+    <div class="ledger__sum"><span>Showing <span class="ledger__sum-num">504</span> of 504 works</span><span>Counts follow the original catalogue exactly</span></div>
+    <div class="section-rule" aria-hidden="true"></div>
   </div>
 </section>
 
@@ -367,6 +414,7 @@
         <p class="card__text">Dance troupes, composers, musicologists, singers and music educators gain direct access to authentic source material — a working library for composition, arrangement and teaching.</p>
       </article>
     </div>
+    <div class="section-rule" aria-hidden="true"></div>
   </div>
 </section>
 
@@ -377,49 +425,86 @@
     <h2 class="h2" data-reveal data-delay="60" style="max-width:24ch">“Hua'er” and Amdo Tibetan folk song: one river, one grammar</h2>
     <p class="research-lead mt-2" data-reveal data-delay="120">In a 73-page comparative study, Tsering examines <span class="hanzi">花儿</span> (Hua'er) alongside Amdo Tibetan <span class="tibetan">ལ་གཞས།</span> (La She), <span class="tibetan">གླུ།</span> (Le) and <span class="tibetan">གར།</span> (Gar / Tse-rik) across the upper Yellow River — where the Qinghai–Tibet and Loess Plateaus meet, and where Tibetan, Qiang and Chinese languages have long intertwined.</p>
 
-    <div class="compare">
-      <div class="compare__row" data-reveal>
-        <div class="compare__key">Shared grammar</div>
-        <div class="compare__val">Hezhou / Huangshui dialects place the <strong>object before the verb</strong> — the same word order as Amdo Tibetan — joined by a particle between object and predicate. Hua'er's filler words mirror the functions of Tibetan <span class="tibetan">ལ་དོན།</span> (la-don) case particles: <span class="hanzi">哈</span> = locative, <span class="hanzi">拉</span> = instrumental (Tibetan <span class="tibetan">བྩེད་སྒྲ།</span>), <span class="hanzi">们</span> = plural (Tibetan <span class="tibetan">རྣམ། དག། ཀུན།</span>), while <span class="hanzi">个 · 者 · 了 · 是 · 哩 · 呀 · 就</span> carry the same semantic and rhythmic weight as Tibetan vocables.</div>
+    <div class="cmp-tabs" role="group" aria-label="Comparative study dimensions">
+      <button class="cmp-tabs__btn is-active" type="button" data-tab="grammar" aria-pressed="true">Shared grammar</button>
+      <button class="cmp-tabs__btn" type="button" data-tab="vocables" aria-pressed="false">Shared vocables</button>
+      <button class="cmp-tabs__btn" type="button" data-tab="narrative" aria-pressed="false">Shared narrative</button>
+      <button class="cmp-tabs__btn" type="button" data-tab="axis" aria-pressed="false">Musical axis</button>
+      <button class="cmp-tabs__btn" type="button" data-tab="distinct" aria-pressed="false">Distinct signatures</button>
+    </div>
+    <div class="cmp-panels">
+      <div class="cmp-panel is-active" data-tab="grammar">
+        <div class="cmp-panel__key">Shared grammar</div>
+        <div class="cmp-panel__val">Hezhou / Huangshui dialects place the <strong>object before the verb</strong> — the same word order as Amdo Tibetan — joined by a particle between object and predicate. Hua'er's filler words mirror the functions of Tibetan <span class="tibetan">ལ་དོན།</span> (la-don) case particles: <span class="hanzi">哈</span> = locative, <span class="hanzi">拉</span> = instrumental (Tibetan <span class="tibetan">བྩེད་སྒྲ།</span>), <span class="hanzi">们</span> = plural (Tibetan <span class="tibetan">རྣམ། དག། ཀུན།</span>), while <span class="hanzi">个 · 者 · 了 · 是 · 哩 · 呀 · 就</span> carry the same semantic and rhythmic weight as Tibetan vocables.</div>
       </div>
-      <div class="compare__row" data-reveal data-delay="60">
-        <div class="compare__key">Shared vocables</div>
-        <div class="compare__val">Openers act as genre signatures across traditions: <strong>“耶 / 啊来 / 啊绕”</strong> mark La She, <strong>“呕耶”</strong> marks Le, <strong>“啊谐 / 啊再”</strong> marks Gar, and <strong>“哎哟”</strong> begins Hua'er — all serving the same function of drawing breath, setting mood and shaping melody.</div>
+      <div class="cmp-panel" data-tab="vocables">
+        <div class="cmp-panel__key">Shared vocables</div>
+        <div class="cmp-panel__val">Openers act as genre signatures across traditions: <strong>“耶 / 啊来 / 啊绕”</strong> mark La She, <strong>“呕耶”</strong> marks Le, <strong>“啊谐 / 啊再”</strong> marks Gar, and <strong>“哎哟”</strong> begins Hua'er — all serving the same function of drawing breath, setting mood and shaping melody.</div>
       </div>
-      <div class="compare__row" data-reveal data-delay="120">
-        <div class="compare__key">Shared narrative arc</div>
-        <div class="compare__val">Hua'er and La She unfold through the same <strong>17-stage emotional progression</strong> — from praise and admiration to courtship, union, separation, betrayal, consolation and reflection — a structure also documented in the 1958 manuscript <em>Collection of Tibetan Folk Ballads</em> at Minzu University of China.</div>
+      <div class="cmp-panel" data-tab="narrative">
+        <div class="cmp-panel__key">Shared narrative arc</div>
+        <div class="cmp-panel__val">Hua'er and La She unfold through the same <strong>17-stage emotional progression</strong> — from praise and admiration to courtship, union, separation, betrayal, consolation and reflection — a structure also documented in the 1958 manuscript <em>Collection of Tibetan Folk Ballads</em> at Minzu University of China. Trace it below with authentic Hua'er verses.</div>
       </div>
-      <div class="compare__row" data-reveal data-delay="180">
-        <div class="compare__key">Shared musical axis</div>
-        <div class="compare__val"><strong>“商” (Shang)</strong> is the recurring axis tone of Hua'er, La She, Le and the <em>dranyen</em> (tuned Yu–Shang–Zhi), regardless of the starting or ending note. <strong>Zhi (<span class="hanzi">徵</span>) mode</strong> is most common, followed by <strong>Shang</strong> and <strong>Yu</strong>; both traditions share a five-part form of calling prelude, upper phrase, connecting filler, lower phrase and cadence.</div>
+      <div class="cmp-panel" data-tab="axis">
+        <div class="cmp-panel__key">Shared musical axis</div>
+        <div class="cmp-panel__val"><strong>“商” (Shang)</strong> is the recurring axis tone of Hua'er, La She, Le and the <em>dranyen</em> (tuned Yu–Shang–Zhi), regardless of the starting or ending note. <strong>Zhi (<span class="hanzi">徵</span>) mode</strong> is most common, followed by <strong>Shang</strong> and <strong>Yu</strong>; both traditions share a five-part form of calling prelude, upper phrase, connecting filler, lower phrase and cadence.</div>
       </div>
-      <div class="compare__row" data-reveal data-delay="240">
-        <div class="compare__key">Distinct signatures</div>
-        <div class="compare__val">Hua'er tends toward a four-tone Zhi mode in triple metre, while La She uses a five-tone Zhi mode in free rhythm; leaps of a <strong>sixth or wider</strong> and metered passages signal Hua'er influence, whereas free, expansive phrasing stays close to La She. The tune-name <strong>“令” (Ling)</strong> is plausibly a phonetic turning of Tibetan <span class="tibetan">གླུ།</span> (Le).</div>
+      <div class="cmp-panel" data-tab="distinct">
+        <div class="cmp-panel__key">Distinct signatures</div>
+        <div class="cmp-panel__val">Hua'er tends toward a four-tone Zhi mode in triple metre, while La She uses a five-tone Zhi mode in free rhythm; leaps of a <strong>sixth or wider</strong> and metered passages signal Hua'er influence, whereas free, expansive phrasing stays close to La She. The tune-name <strong>“令” (Ling)</strong> is plausibly a phonetic turning of Tibetan <span class="tibetan">གླུ།</span> (Le).</div>
       </div>
     </div>
 
-    <h3 class="h3 mt-3" data-reveal style="font-size:clamp(1.2rem,2vw,1.6rem)">The seventeen stages of love</h3>
-    <ol class="arc" data-reveal data-delay="80">
-      <li class="arc__item hanzi">赞美 · Praise</li>
-      <li class="arc__item hanzi">爱慕 · Admiration</li>
-      <li class="arc__item hanzi">试探 · Testing</li>
-      <li class="arc__item hanzi">追求 · Pursuit</li>
-      <li class="arc__item hanzi">抒怨 · Complaint</li>
-      <li class="arc__item hanzi">热恋 · Ardour</li>
-      <li class="arc__item hanzi">约会 · Tryst</li>
-      <li class="arc__item hanzi">欢会 · Reunion</li>
-      <li class="arc__item hanzi">盟誓 · Vow</li>
-      <li class="arc__item hanzi">别情 · Parting</li>
-      <li class="arc__item hanzi">离愁 · Sorrow</li>
-      <li class="arc__item hanzi">等苦 · Waiting</li>
-      <li class="arc__item hanzi">疑忌 · Doubt</li>
-      <li class="arc__item hanzi">情变 · Change</li>
-      <li class="arc__item hanzi">背弃 · Betrayal</li>
-      <li class="arc__item hanzi">劝慰 · Consolation</li>
-      <li class="arc__item hanzi">感悟 · Reflection</li>
-    </ol>
+    <!-- Visual: pentatonic axis with Shang highlighted -->
+    <div class="axis-card" data-reveal>
+      <div class="axis-card__title">The pentatonic axis · 宫 商 角 徵 羽</div>
+      <div class="axis-notes">
+        <div class="axis-note"><span class="axis-note__dot"></span>宫 Gong</div>
+        <div class="axis-note axis-note--axis"><span class="axis-note__dot"></span>商 Shang · Axis</div>
+        <div class="axis-note"><span class="axis-note__dot"></span>角 Jue</div>
+        <div class="axis-note"><span class="axis-note__dot"></span>徵 Zhi</div>
+        <div class="axis-note"><span class="axis-note__dot"></span>羽 Yu</div>
+      </div>
+      <p class="cmp-panel__val mt-2" style="text-align:center;font-size:0.82rem">The <em>dranyen</em> is tuned in three courses — Yu · Shang · Zhi — placing Shang at the acoustic centre of the repertoire.</p>
+    </div>
+
+    <!-- Interactive 17-stage arc player -->
+    <div class="arc-wrap" data-reveal>
+      <div class="arc-tools">
+        <button class="arc-play" type="button"><span class="arc-play__ico" aria-hidden="true">▶</span><span class="arc-play__label">Trace the 17 stages</span></button>
+        <div class="arc-progress" aria-hidden="true"><div class="arc-progress__fill"></div></div>
+      </div>
+      <ol class="arc" role="group" aria-label="Seventeen stages of the narrative arc">
+        <li><button class="arc__item hanzi" type="button" aria-pressed="true">赞美 · Praise</button></li>
+        <li><button class="arc__item hanzi" type="button" aria-pressed="false">爱慕 · Admiration</button></li>
+        <li><button class="arc__item hanzi" type="button" aria-pressed="false">试探 · Testing</button></li>
+        <li><button class="arc__item hanzi" type="button" aria-pressed="false">追求 · Pursuit</button></li>
+        <li><button class="arc__item hanzi" type="button" aria-pressed="false">抒怨 · Complaint</button></li>
+        <li><button class="arc__item hanzi" type="button" aria-pressed="false">热恋 · Ardour</button></li>
+        <li><button class="arc__item hanzi" type="button" aria-pressed="false">约会 · Tryst</button></li>
+        <li><button class="arc__item hanzi" type="button" aria-pressed="false">欢会 · Reunion</button></li>
+        <li><button class="arc__item hanzi" type="button" aria-pressed="false">盟誓 · Vow</button></li>
+        <li><button class="arc__item hanzi" type="button" aria-pressed="false">别情 · Parting</button></li>
+        <li><button class="arc__item hanzi" type="button" aria-pressed="false">离愁 · Sorrow</button></li>
+        <li><button class="arc__item hanzi" type="button" aria-pressed="false">等苦 · Waiting</button></li>
+        <li><button class="arc__item hanzi" type="button" aria-pressed="false">疑忌 · Doubt</button></li>
+        <li><button class="arc__item hanzi" type="button" aria-pressed="false">情变 · Change</button></li>
+        <li><button class="arc__item hanzi" type="button" aria-pressed="false">背弃 · Betrayal</button></li>
+        <li><button class="arc__item hanzi" type="button" aria-pressed="false">劝慰 · Consolation</button></li>
+        <li><button class="arc__item hanzi" type="button" aria-pressed="false">感悟 · Reflection</button></li>
+      </ol>
+      <div class="arc-stage" aria-live="polite">
+        <div>
+          <div class="arc-stage__num">01</div>
+          <div class="arc-stage__name hanzi">赞美</div>
+          <div class="arc-stage__en">Praise</div>
+        </div>
+        <div>
+          <p class="arc-stage__verse hanzi">远看黄河是一条线，近看黄河是海沿；<br>远看尕妹是黄金莲，近看尕妹是牡丹。</p>
+          <p class="arc-stage__gloss">Distant, the Yellow River is a thread; up close, a sea's edge — so the beloved grows more radiant the nearer one comes.</p>
+        </div>
+      </div>
+    </div>
 
     <div class="mt-3" data-reveal>
       <blockquote class="quote quote-lg">
@@ -428,6 +513,7 @@
         <cite>— From <em>On the Word–Music Relationship between Hua'er and Amdo Tibetan Folk Song</em></cite>
       </blockquote>
     </div>
+    <div class="section-rule" aria-hidden="true"></div>
   </div>
 </section>
 
@@ -533,5 +619,6 @@
 <button class="to-top" type="button" aria-label="Back to top" title="Back to top">↑</button>
 
 <script src="assets/js/main.js?v=20261229a" defer></script>
+<script src="assets/js/research.js?v=20261230b" defer></script>
 </body>
 </html>
