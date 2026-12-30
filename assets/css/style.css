@@ -763,6 +763,26 @@ button, input, textarea { font: inherit; color: inherit; }
   font-size: 0.64rem; letter-spacing: 0.26em; text-transform: uppercase;
   color: var(--text-mute); margin-top: 0.75rem;
 }
+.stats__divider {
+  grid-column: 1 / -1;
+  display: flex; align-items: center; justify-content: space-between;
+  flex-wrap: wrap; gap: 0.75rem 1.5rem;
+  margin-top: clamp(1rem, 3vw, 2rem);
+  padding-top: 1.35rem;
+  border-top: 1px solid var(--hairline-2);
+}
+.stats__divider-label {
+  font-size: 0.64rem; letter-spacing: 0.28em; text-transform: uppercase;
+  color: var(--gold);
+}
+.stats__divider-link {
+  font-size: 0.64rem; letter-spacing: 0.2em; text-transform: uppercase;
+  color: var(--text-mute); text-decoration: none;
+  transition: color 0.3s var(--ease);
+}
+.stats__divider-link:hover { color: var(--gold-lite); }
+.stats__divider-link span { display: inline-block; transition: transform 0.3s var(--ease); }
+.stats__divider-link:hover span { transform: translateX(4px); }
 
 /* ---------- 15. Pull quote ---------- */
 .quote {
